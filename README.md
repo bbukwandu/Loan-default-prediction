@@ -120,5 +120,5 @@ See `data/README.md` for full local setup instructions and `data/schema.sql` to 
 - Apply SMOTE oversampling on the training set rather than class weighting alone — likely more effective for this level of imbalance
 - Replace caret's Random Forest wrapper with a direct `randomForest()` call for more reliable class weight behavior
 - Tune XGBoost hyperparameters (max_depth, eta, nrounds) systematically using grid search rather than fixed values
-- Source a richer dataset — 10 features with an 88/12 imbalance is a genuine ceiling on what any model can achieve here
+- Source a richer dataset — 10 features with an 88/12 imbalance is a ceiling on what any model can achieve here
 - Track experiments with MLflow rather than separate R scripts
